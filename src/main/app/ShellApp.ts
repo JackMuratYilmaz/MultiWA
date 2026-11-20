@@ -238,7 +238,7 @@ export async function startShell(): Promise<{ focusMainWindow: () => void }> {
   // window after it, that account is brought to the front. Increases while the user is working in MultiWA are
   // ignored, so clicking between windows never switches tabs. The primary branch (the page's own focus request →
   // onAttention → bringToFront) stays in place as well.
-  const ATTENTION_WINDOW_MS = 2_000;
+  const ATTENTION_WINDOW_MS = 30_000;
   const lastUnread = new Map<string, number>();
   let recentIncrease: { id: string; at: number } | null = null;
   function routeRecentAttention(): void {

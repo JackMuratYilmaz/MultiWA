@@ -69,7 +69,7 @@ One `persist:wa-<accountId>` partition per account (`partitionFor`). The partiti
 WhatsApp Web's own `Notification` calls become OS notifications (permission granted to the WhatsApp main frame only). Click routing: the feasibility spike (`docs/M0-FEASIBILITY.md`, question 3) could not observe which Electron signal fires on a notification click, so **both branches are implemented** in `ShellApp.ts`:
 
 1. the page's own focus request path: `AccountRuntime` forwards a `webContents 'focus'` event that the shell did not cause as `onAttention(id)` → `bringToFront(id)`;
-2. the fallback: `onChange` records the account whose unread count rose most recently; `app.on('activate')` and `win.on('focus')` within 30 s of that increase bring that account to the front.
+2. the fallback: `onChange` records the account whose unread count rose most recently; `app.on('activate')` and `win.on('focus')` within 10 s of that increase bring that account to the front.
 
 MultiWA raises its own notifications only for finished downloads and for an account going offline while its window is not focused. Notification bodies are never read or stored.
 

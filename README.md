@@ -4,7 +4,7 @@
 
 Several WhatsApp accounts, one window. A desktop app for macOS and Windows that runs several WhatsApp Web sessions side by side, one per tab, each with its own login.
 
-Website: https://avvamobile.github.io/AvvaMobile.MultiWA/
+Website: https://jackmuratyilmaz.github.io/MultiWA/
 
 ![MultiWA with three account tabs; two accounts open side by side](docs/images/multiwa.png)
 
@@ -19,7 +19,7 @@ Website: https://avvamobile.github.io/AvvaMobile.MultiWA/
 
 ## Install
 
-Download from [Releases](https://github.com/AvvaMobile/AvvaMobile.MultiWA/releases/latest):
+Download from [Releases](https://github.com/JackMuratYilmaz/MultiWA/releases/latest):
 
 - macOS: `MultiWA-<version>-arm64.dmg` (Apple silicon) or `MultiWA-<version>-x64.dmg` (Intel). Signed and notarized; updates install themselves.
 - Windows: `MultiWA-Setup-<version>.exe`. Per-user install, no admin rights. The installer is not code-signed yet: SmartScreen → *More info* → *Run anyway*.

@@ -643,7 +643,7 @@ export async function startShell(): Promise<{ focusMainWindow: () => void }> {
         submenu: [
           ...(isMac ? [] : [updatesItem, { type: 'separator' } as MenuItemConstructorOptions]),
           { label: 'Open Logs Folder', click: () => shell.showItemInFolder(diag.file) },
-          { label: 'MultiWA on GitHub', click: () => void shell.openExternal('https://github.com/AvvaMobile/AvvaMobile.MultiWA') },
+          { label: 'MultiWA on GitHub', click: () => void shell.openExternal('https://github.com/JackMuratYilmaz/MultiWA') },
           { label: 'Buy Me a Coffee', click: () => void shell.openExternal(BUY_ME_A_COFFEE_URL) },
         ],
       },

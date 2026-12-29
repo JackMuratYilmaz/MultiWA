@@ -22,8 +22,8 @@ electronFuses:
   resetAdHocDarwinSignature: true
 publish:
   provider: github
-  owner: AvvaMobile
-  repo: AvvaMobile.MultiWA
+  owner: JackMuratYilmaz
+  repo: MultiWA
   releaseType: draft
 
 mac:
